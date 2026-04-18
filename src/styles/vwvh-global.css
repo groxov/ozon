@@ -1,0 +1,28 @@
+/* Global VW/VH Styles */
+
+/* Sidebar responsive width */
+@media (min-width: 1024px) {
+  .sidebar-vw {
+    width: 15vw !important;
+  }
+}
+
+@media (max-width: 1023px) {
+  .sidebar-vw {
+    width: 100% !important;
+  }
+}
+
+/* Main content margin */
+@media (min-width: 1024px) {
+  .main-content-vw {
+    margin-left: 15vw !important;
+  }
+}
+
+@media (max-width: 1023px) {
+  .main-content-vw {
+    margin-left: 0 !important;
+  }
+}
+
